@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marketing &amp; Vendas — Curso de Marketing Digital</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#070b1a;--bg2:#0d1329;--card:#111833;--text:#eef1ff;--muted:#9aa4c7;--line:#222c52;--acc:#c6ff3d;--acc-t:#0a0f1f;--blue:#4d7cff;--pink:#ff4d8d;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f7ff;--bg2:#eaeefc;--card:#fff;--text:#0b1023;--muted:#566089;--line:#d8def5;--acc:#5a32ff;--acc-t:#fff;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f5f7ff;--bg2:#eaeefc;--card:#fff;--text:#0b1023;--muted:#566089;--line:#d8def5;--acc:#5a32ff;--acc-t:#fff;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-x:hidden}
+h1,h2,h3,.logo,.btn{font-family:Sora,Inter,system-ui,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+.bar{background:linear-gradient(90deg,var(--pink),var(--blue));color:#fff;text-align:center;font-size:.85rem;padding:9px 12px;font-weight:600}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em}.logo b{color:var(--acc)}
+.nl{display:flex;gap:22px;align-items:center}.nl a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}.nl a:hover{color:var(--text)}
+@media(max-width:760px){.nl a.l{display:none}}
+.btn{display:inline-block;cursor:pointer;background:var(--acc);color:var(--acc-t);padding:15px 30px;border-radius:14px;font-weight:800;font-size:1rem;border:0;text-decoration:none;transition:.2s;box-shadow:0 10px 30px color-mix(in srgb,var(--acc) 35%,transparent)}
+.btn:hover{transform:translateY(-3px)}
+.btn.s{padding:10px 20px;font-size:.88rem;box-shadow:none;border-radius:11px}
+.btn.o{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:70px 0 50px;position:relative}
+.hero::before{content:"";position:absolute;inset:-40px -20px auto auto;width:420px;height:420px;background:radial-gradient(circle,color-mix(in srgb,var(--blue) 45%,transparent),transparent 70%);z-index:-1}
+@media(max-width:900px){.hero{grid-template-columns:1fr;text-align:center}.hero .cta,.hero .mini{justify-content:center}}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);padding:7px 14px;border-radius:99px;font-size:.82rem;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pu 1.5s infinite}
+@keyframes pu{50%{opacity:.3}}
+h1{font-size:clamp(2.2rem,5.6vw,3.7rem);line-height:1.05;margin:20px 0 18px;letter-spacing:-.035em;font-weight:800}
+.hl{color:var(--acc)}
+.lead{color:var(--muted);font-size:1.12rem;max-width:560px}
+@media(max-width:900px){.lead{margin:0 auto}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}
+.mini{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+.code{background:#0a0f20;border:1px solid #27325e;border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(2deg);color:#dfe6ff}
+.code .t{display:flex;gap:7px;padding:12px 16px;background:#121a38}.code .t span{width:11px;height:11px;border-radius:50%;background:#ff5f57}.code .t span:nth-child(2){background:#febc2e}.code .t span:nth-child(3){background:#28c840}
+.code pre{margin:0;padding:20px;font:.85rem/1.7 ui-monospace,Menlo,Consolas,monospace;overflow:auto}
+.k{color:#ff7ab2}.s2{color:#c6ff3d}.c{color:#6c7aa8}.f{color:#7aa2ff}
+.sales{margin:0 18px 18px;background:#121a38;border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:#9aa4c7}
+.sales b{color:#c6ff3d;font-size:1.3rem;font-family:Sora,sans-serif}
+.tech{border-block:1px solid var(--line);background:var(--bg2);padding:22px 0;margin-top:20px}
+.tech .w{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px 28px;color:var(--muted);font-weight:700;font-family:Sora,sans-serif;font-size:.95rem}
+section{padding:76px 0}
+.eye{color:var(--acc);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+h2{font-size:clamp(1.75rem,4.4vw,2.6rem);text-align:center;margin:10px 0 12px;letter-spacing:-.025em;line-height:1.15}
+.sub{text-align:center;color:var(--muted);max-width:580px;margin:0 auto 44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc)}
+.ic{width:50px;height:50px;border-radius:14px;background:color-mix(in srgb,var(--acc) 16%,transparent);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.mod summary{cursor:pointer;padding:20px 24px;font-weight:700;display:flex;justify-content:space-between;gap:12px;font-family:Sora,sans-serif;list-style:none}
+.mod summary::-webkit-details-marker{display:none}.mod summary small{color:var(--acc);font-family:Inter,sans-serif;font-weight:600}
+.mod ul{margin:0;padding:0 24px 20px 44px;color:var(--muted)}.mod li{padding:3px 0}
+.who{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px}
+.av{width:150px;height:150px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--pink));display:grid;place-items:center;font-size:3.4rem;font-weight:800;color:#fff;font-family:Sora,sans-serif}
+.who h3{margin:0;font-size:1.5rem}.who p{color:var(--muted)}
+@media(max-width:700px){.who{grid-template-columns:1fr;text-align:center}.av{margin:0 auto}}
+.q p{font-size:1rem;margin:0 0 16px}.q .a{display:flex;gap:12px;align-items:center}.q .p{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--blue));display:grid;place-items:center;font-weight:800;color:var(--acc-t)}.q small{color:var(--muted);display:block}.st{color:#ffc53d;margin-bottom:8px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;max-width:800px;margin:0 auto}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 28px;position:relative;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--acc);box-shadow:0 0 60px color-mix(in srgb,var(--acc) 22%,transparent)}
+.tagp{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--acc);color:var(--acc-t);font-size:.74rem;font-weight:800;padding:5px 16px;border-radius:99px;white-space:nowrap}
+.plan h3{margin:0;font-size:1.3rem}.old{color:var(--muted);text-decoration:line-through;margin-top:14px}
+.pr{font-family:Sora,sans-serif;font-size:3.2rem;font-weight:800;line-height:1.1}.pr small{font-size:1rem;color:var(--muted);font-weight:500}
+.plan ul{list-style:none;padding:0;margin:22px 0;flex:1}.plan li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}.plan li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:900}
+.plan .btn{text-align:center;width:100%}
+.safe{text-align:center;color:var(--muted);font-size:.88rem;margin-top:26px}
+.cd{display:flex;gap:10px;justify-content:center;margin-bottom:34px}.cd div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 0;width:76px;text-align:center}
+.cd b{display:block;font-family:Sora,sans-serif;font-size:1.6rem;color:var(--acc)}.cd span{font-size:.68rem;color:var(--muted);text-transform:uppercase}
+.guar{display:flex;gap:22px;align-items:center;background:var(--card);border:1px dashed var(--acc);border-radius:22px;padding:26px;max-width:800px;margin:34px auto 0}.guar span{font-size:3rem}.guar p{margin:4px 0 0;color:var(--muted)}
+details.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px;max-width:760px;margin-inline:auto}
+details.f summary{cursor:pointer;font-weight:600}details.f p{color:var(--muted);margin:10px 0 0}
+.fin{background:linear-gradient(135deg,var(--blue),var(--pink));border-radius:30px;text-align:center;padding:60px 24px;color:#fff}
+.fin h2{color:#fff}.fin p{opacity:.92;margin:0 0 26px}.fin .btn{background:#fff;color:#0b1023;box-shadow:none}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.88rem;text-align:center}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.8rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:25}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+.ov{position:fixed;inset:0;background:rgba(3,6,18,.75);backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;z-index:60;padding:16px}.ov.on{display:flex}
+.md{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;width:100%;max-width:420px;position:relative;max-height:92vh;overflow:auto}
+.x{position:absolute;right:14px;top:8px;background:none;border:0;color:var(--muted);font-size:1.7rem;cursor:pointer}
+.tb{display:flex;background:var(--bg);border-radius:12px;padding:4px;margin-bottom:16px}.tb button{flex:1;padding:10px;border:0;border-radius:9px;background:none;color:var(--muted);font-weight:700;cursor:pointer;font-family:inherit}.tb button.on{background:var(--acc);color:var(--acc-t)}
+.md h3{margin:0 0 2px;font-size:1.3rem}.md .d{color:var(--muted);margin:0 0 6px;font-size:.9rem}
+label{display:block;font-size:.82rem;margin:12px 0 4px;color:var(--muted);font-weight:500}
+input[type=text],input[type=email],input[type=password],input[type=tel]{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:1rem;font-family:inherit}
+input:focus{outline:2px solid var(--acc);border-color:transparent}
+.chk{display:flex;gap:8px;font-size:.82rem;color:var(--muted);margin:14px 0}
+.msg{min-height:20px;font-size:.86rem;margin:8px 0;color:var(--pink)}.msg.ok{color:var(--acc)}
+.md .btn{width:100%}.hide{display:none}.hello{text-align:center}.hello .av{width:70px;height:70px;font-size:1.8rem;margin:0 auto 10px}
+.qr{background:#fff;border-radius:16px;padding:14px;display:grid;place-items:center;width:fit-content;margin:12px auto}
+.cp{display:flex;gap:8px}.cp input{flex:1;min-width:0;font-size:.8rem}.cp .btn{width:auto}
+.stp{color:var(--muted);font-size:.86rem;padding-left:20px;margin:14px 0}.stp li{margin-bottom:4px}
+.warn{background:color-mix(in srgb,var(--pink) 15%,transparent);border:1px solid var(--pink);border-radius:12px;padding:10px 12px;font-size:.82rem;margin:8px 0}
+.pl{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;margin-top:14px}@media(max-width:800px){.pl{grid-template-columns:1fr}}
+.vid{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;display:grid;place-items:center;color:#9aa4c7;text-align:center;padding:16px;font-size:.9rem}.vid iframe{width:100%;height:100%;border:0}
+.lst{max-height:420px;overflow:auto}.lm{font-weight:700;font-size:.82rem;color:var(--acc);margin:12px 0 6px}
+.li{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:10px;margin-bottom:6px;cursor:pointer;font-family:inherit;font-size:.88rem}.li.on{border-color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="bar">🔥 Oferta de lançamento: acesso completo por apenas R$ 65 · só até o fim do contador</div>
+<nav><div class="w"><div class="logo">Marketing<b>&amp;</b>Vendas</div>
+<div class="nl"><a class="l" href="#conteudo">Conteúdo</a><a class="l" href="#professor">Professor</a><a class="l" href="#planos">Preço</a><a class="l" href="#faq">Dúvidas</a>
+<span id="no"><button class="btn o s" onclick="openAuth('login')">Entrar</button> <button class="btn s" onclick="openAuth('reg')">Criar conta</button></span>
+<span id="yes" class="hide"><button class="btn o s" onclick="openArea()">🎬 Área do aluno</button> <button class="btn s" onclick="openAuth('me')" id="nn"></button></span></div></div></nav>
+
+<div class="w">
+<div class="hero">
+<div>
+<span class="pill"><i></i> Turma aberta · vagas limitadas</span>
+<h1>Domine o <span class="hl">marketing digital</span> e <span class="hl">venda</span> todos os dias</h1>
+<p class="lead">Aprenda tráfego pago, SEO, copywriting e funis de vendas do zero. Estratégias práticas para atrair clientes e faturar online, com um preço que cabe no seu bolso.</p>
+<div class="cta"><button class="btn" onclick="openAuth('reg')">Quero começar por R$ 65 →</button><a class="btn o" href="#conteudo">Ver o conteúdo</a></div>
+<div class="mini"><span>✔ Acesso imediato</span><span>✔ Sem mensalidade</span><span>✔ Garantia de 7 dias</span></div>
+</div>
+<div class="code"><div class="t"><span></span><span></span><span></span></div>
+<pre><span class="c">// plano de campanha</span>
+<span class="k">const</span> <span class="f">campanha</span> = {
+  canal: <span class="s2">"Meta Ads + Google"</span>,
+  verba: <span class="s2">"R$ 30/dia"</span>,
+  funil: <span class="s2">"anúncio → página → venda"</span>
+};
+<span class="f">lancar</span>(campanha); <span class="c">// leads chegando 🚀</span></pre>
+<div class="sales"><span>Faturamento hoje<br>(exemplo)</span><b>R$ 1.280,00</b></div></div>
+</div></div>
+<div class="tech"><div class="w"><span>Meta Ads</span><span>Google Ads</span><span>TikTok Ads</span><span>SEO</span><span>E-mail</span><span>WhatsApp</span><span>Analytics</span><span>Copywriting</span></div></div>
+
+<div class="w">
+<section id="beneficios" class="rv"><div class="eye">Por que este curso</div><h2>Atrair, convencer e vender: o método completo</h2><p class="sub">Pare de postar sem resultado. Aprenda estratégias que geram clientes de verdade.</p>
+<div class="grid">
+<div class="card"><div class="ic">🎯</div><h3>Tráfego pago do zero</h3><p>Meta Ads, Google Ads e TikTok Ads, da conta ao primeiro anúncio lucrativo.</p></div>
+<div class="card"><div class="ic">🔍</div><h3>SEO e conteúdo</h3><p>Apareça no topo do Google e ganhe clientes sem pagar por clique.</p></div>
+<div class="card"><div class="ic">✍️</div><h3>Copywriting que vende</h3><p>Textos e anúncios que despertam desejo e levam à compra.</p></div>
+<div class="card"><div class="ic">🧲</div><h3>Funis de vendas</h3><p>Monte o caminho que transforma desconhecidos em compradores.</p></div>
+<div class="card"><div class="ic">📊</div><h3>Métricas e resultados</h3><p>Entenda os números, otimize campanhas e escale o que funciona.</p></div>
+<div class="card"><div class="ic">💬</div><h3>WhatsApp e e-mail</h3><p>Automações para vender e fidelizar no piloto automático.</p></div>
+</div></section>
+
+<section id="conteudo" class="rv"><div class="eye">Conteúdo</div><h2>O que você vai estudar</h2><p class="sub">Clique em cada módulo para ver as aulas.</p>
+<details class="mod" open><summary>Módulo 1 · Fundamentos do marketing digital <small>10 aulas</small></summary><ul><li>Como funciona o mercado digital</li><li>Público-alvo e persona</li><li>Posicionamento e proposta de valor</li><li>Planejamento de campanhas</li></ul></details>
+<details class="mod"><summary>Módulo 2 · Tráfego pago: Meta e Instagram <small>18 aulas</small></summary><ul><li>Criando contas e o Gerenciador de Anúncios</li><li>Públicos, criativos e orçamento</li><li>Remarketing e pixel</li><li>Como escalar campanhas</li></ul></details>
+<details class="mod"><summary>Módulo 3 · Google Ads e SEO <small>16 aulas</small></summary><ul><li>Pesquisa de palavras-chave</li><li>Campanhas na rede de pesquisa</li><li>SEO on-page e off-page</li><li>Google Analytics e métricas</li></ul></details>
+<details class="mod"><summary>Módulo 4 · Copywriting, funis e conversão <small>14 aulas</small></summary><ul><li>Gatilhos mentais e persuasão</li><li>Páginas de vendas que convertem</li><li>Isca digital e captura de leads</li><li>Funis de vendas na prática</li></ul></details>
+<details class="mod"><summary>Módulo 5 · Vendas, e-mail e WhatsApp <small>14 aulas</small></summary><ul><li>E-mail marketing e automações</li><li>Vendas pelo WhatsApp</li><li>Como precificar serviços e fechar clientes</li><li>Como conseguir seus primeiros clientes</li></ul></details>
+</section>
+
+<section id="professor" class="rv"><div class="who"><div class="av">P</div><div><div class="eye" style="text-align:left">Seu professor</div><h3>Nome do Professor</h3><p>Especialista em marketing digital e tráfego pago, com anos de experiência criando campanhas e estratégias de vendas para negócios de todos os tamanhos. Sua missão: ensinar o caminho prático para faturar na internet.</p></div></div></section>
+
+<section class="rv"><div class="eye">Depoimentos</div><h2>Alunos que já estão colhendo resultados</h2><p class="sub">Exemplos ilustrativos: substitua pelos depoimentos reais dos seus alunos.</p>
+<div class="grid">
+<div class="card q"><div class="st">★★★★★</div><p>Comecei sem saber nada de anúncios e, em poucas semanas, já tinha minhas primeiras vendas.</p><div class="a"><div class="p">C</div><div><b>Camila R.</b><small>Freelancer</small></div></div></div>
+<div class="card q"><div class="st">★★★★★</div><p>Aprendi a investir em tráfego com estratégia e hoje meu negócio vende todos os dias.</p><div class="a"><div class="p">L</div><div><b>Lucas M.</b><small>Empreendedor</small></div></div></div>
+<div class="card q"><div class="st">★★★★★</div><p>Didática simples e direta. Valeu cada centavo, ainda mais por esse preço.</p><div class="a"><div class="p">F</div><div><b>Fernanda S.</b><small>Estudante</small></div></div></div>
+</div></section>
+
+<section id="planos" class="rv"><div class="eye">Investimento</div><h2>Preço justo para mudar de carreira</h2><p class="sub">Oferta de lançamento encerra em:</p>
+<div class="cd"><div><b id="d">00</b><span>dias</span></div><div><b id="h">00</b><span>horas</span></div><div><b id="m">00</b><span>min</span></div><div><b id="s">00</b><span>seg</span></div></div>
+<div class="plans">
+<div class="plan"><h3>Essencial</h3><div class="old">De R$ 297</div><div class="pr">R$ 65 <small>à vista</small></div><small style="color:var(--muted)">pagamento via Pix com QR Code</small>
+<ul><li>Todos os 5 módulos (72 aulas)</li><li>Planilhas e modelos prontos</li><li>Acesso por 12 meses</li><li>Certificado de conclusão</li></ul><button class="btn o" onclick="buy('essencial')">Comprar com Pix</button></div>
+<div class="plan hot"><span class="tagp">⭐ MELHOR CUSTO-BENEFÍCIO</span><h3>Completo</h3><div class="old">De R$ 497</div><div class="pr">R$ 147 <small>à vista</small></div><small style="color:var(--muted)">pagamento via Pix com QR Code</small>
+<ul><li>Tudo do plano Essencial</li><li>Mentoria em grupo ao vivo</li><li>Templates de anúncios e copy</li><li>Comunidade exclusiva</li><li>Acesso vitalício</li></ul><button class="btn" onclick="buy('completo')">Comprar com Pix</button></div>
+</div>
+<div class="guar"><span>🛡️</span><div><b>Garantia incondicional de 7 dias</b><p>Entre, assista às aulas e, se não gostar, devolvemos 100% do seu dinheiro.</p></div></div>
+<p class="safe">🔒 Pagamento via Pix · Pix com QR Code ou copia e cola</p></section>
+
+<section id="faq" class="rv"><div class="eye">Dúvidas</div><h2>Perguntas frequentes</h2><p class="sub">&nbsp;</p>
+<details class="f"><summary>Preciso ter experiência?</summary><p>Não. O curso começa do zero e avança passo a passo.</p></details>
+<details class="f"><summary>Em quanto tempo recebo o acesso?</summary><p>Assim que confirmarmos o seu Pix, você recebe o código para liberar as videoaulas.</p></details>
+<details class="f"><summary>Posso estudar pelo celular?</summary><p>Sim, as aulas funcionam no celular, tablet e computador.</p></details>
+<details class="f"><summary>Como funciona a garantia?</summary><p>Você tem 7 dias para pedir o reembolso total, sem burocracia.</p></details>
+<details class="f"><summary>Como faço o pagamento?</summary><p>Pelo Pix: escaneie o QR Code ou use o código copia e cola. Depois envie o comprovante e receba seu código de acesso.</p></details>
+</section>
+
+<section class="rv"><div class="fin"><h2>Sua primeira campanha pode estar no ar esta semana</h2><p>Crie sua conta e comece hoje mesmo por um preço que cabe no bolso.</p><button class="btn" onclick="openAuth('reg')">Criar minha conta →</button></div></section>
+</div>
+<footer><div class="w"><div class="logo" style="margin-bottom:8px">Marketing<b>&amp;</b>Vendas</div>© 2026 Marketing &amp; Vendas · Todos os direitos reservados · Termos de uso · Política de privacidade</div></footer>
+<a class="wa" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<div class="ov" id="ov" onclick="if(event.target===this)closeAuth()"><div class="md">
+<button class="x" onclick="closeAuth()" aria-label="Fechar">×</button>
+<div id="fm"><div class="tb"><button id="tL" onclick="tab('login')">Entrar</button><button id="tR" onclick="tab('reg')">Criar conta</button></div>
+<div id="fL"><h3>Bem-vindo de volta</h3><p class="d">Acesse sua conta para continuar.</p>
+<label>E-mail</label><input type="email" id="le" placeholder="voce@email.com" autocomplete="email">
+<label>Senha</label><input type="password" id="lp" autocomplete="current-password">
+<div class="msg" id="lm"></div><button class="btn" onclick="login()">Entrar</button></div>
+<div id="fR" class="hide"><h3>Crie sua conta grátis</h3><p class="d">Leva menos de 1 minuto.</p>
+<label>Nome completo</label><input type="text" id="rn" autocomplete="name">
+<label>E-mail</label><input type="email" id="re" placeholder="voce@email.com" autocomplete="email">
+<label>WhatsApp</label><input type="tel" id="rw" placeholder="(13) 99999-9999" autocomplete="tel">
+<label>Senha (mínimo 6 caracteres)</label><input type="password" id="rp" autocomplete="new-password">
+<label>Confirmar senha</label><input type="password" id="rc" autocomplete="new-password">
+<label class="chk"><input type="checkbox" id="rt"> Li e aceito os termos de uso e a política de privacidade.</label>
+<div class="msg" id="rm"></div><button class="btn" onclick="register()">Criar minha conta</button></div></div>
+<div id="me" class="hello hide"><div class="av" id="av"></div><h3 id="mn"></h3><p class="d" id="mem"></p><p style="color:var(--muted)">Sua conta está ativa. Escolha seu plano e comece a estudar.</p><a class="btn" style="display:block;text-align:center" href="#planos" onclick="closeAuth()">Ver planos</a><button class="btn o" style="margin-top:10px" onclick="logout()">Sair</button></div>
+</div></div>
+
+<div class="ov" id="ck" onclick="if(event.target===this)closeCk()"><div class="md" style="max-width:460px">
+<button class="x" onclick="closeCk()" aria-label="Fechar">×</button>
+<h3>Pagar com Pix</h3><p class="d" id="ckp"></p>
+<div id="ckw" class="warn hide">⚠️ Modo demonstração: coloque sua chave Pix no bloco CONFIG do código para receber de verdade.</div>
+<div class="qr"><div id="qr"></div></div>
+<label>Pix copia e cola</label><div class="cp"><input type="text" id="pixc" readonly><button class="btn s" id="cpb" onclick="copyPix()">Copiar</button></div>
+<ol class="stp"><li>No app do seu banco, escolha Pix e use <b>Ler QR Code</b> ou <b>Copia e Cola</b>.</li><li>Confira o valor e finalize o pagamento.</li><li>Envie o comprovante pelo WhatsApp e receba seu <b>código de acesso</b>.</li></ol>
+<a class="btn" id="wal" target="_blank" rel="noopener" style="display:block;text-align:center">Enviar comprovante no WhatsApp</a>
+<button class="btn o" style="margin-top:10px" onclick="closeCk();openArea()">Já tenho meu código</button>
+</div></div>
+<div class="ov" id="ar" onclick="if(event.target===this)closeAr()"><div class="md" style="max-width:1000px"><button class="x" onclick="closeAr()" aria-label="Fechar">×</button><div id="arc"></div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== CONFIGURE AQUI ===== */
+const CONFIG={
+ PIX_KEY:"CONFIGURE-SUA-CHAVE-PIX", /* CPF, CNPJ, e-mail, telefone (+55...) ou chave aleatória */
+ NOME:"Seu Nome Completo", CIDADE:"Sua Cidade",
+ WHATSAPP:"5500000000000",
+ CODIGOS:["ALUNO2026"], /* códigos de acesso que você envia após confirmar o Pix */
+ AULAS:[ /* id = código do vídeo no YouTube (ex.: dQw4w9WgXcQ da URL youtube.com/watch?v=...) */
+  {m:"Módulo 1 · Fundamentos",t:"Boas-vindas e como estudar",id:""},
+  {m:"Módulo 1 · Fundamentos",t:"Persona e proposta de valor",id:""},
+  {m:"Módulo 2 · Meta Ads",t:"Criando sua conta de anúncios",id:""},
+  {m:"Módulo 2 · Meta Ads",t:"Sua primeira campanha",id:""},
+  {m:"Módulo 3 · Google e SEO",t:"Palavras-chave na prática",id:""},
+  {m:"Módulo 3 · Google e SEO",t:"Campanha na rede de pesquisa",id:""},
+  {m:"Módulo 4 · Copy e funis",t:"Gatilhos mentais",id:""},
+  {m:"Módulo 4 · Copy e funis",t:"Montando seu funil",id:""},
+  {m:"Módulo 5 · Vendas",t:"Vendas pelo WhatsApp",id:""},
+  {m:"Módulo 5 · Vendas",t:"Como fechar seus primeiros clientes",id:""}
+ ]};
+/* ========================== */
+const $=i=>document.getElementById(i);
+function st(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+async function hs(t){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){return t}}
+function openAuth(m){$("ov").classList.add("on");st("session")?show():tab(m==="reg"?"reg":"login")}
+function closeAuth(){$("ov").classList.remove("on")}
+function tab(t){$("fm").classList.remove("hide");$("me").classList.add("hide");const l=t==="login";$("fL").classList.toggle("hide",!l);$("fR").classList.toggle("hide",l);$("tL").classList.toggle("on",l);$("tR").classList.toggle("on",!l);$("lm").textContent=$("rm").textContent=""}
+function msg(i,t,ok){const e=$(i);e.textContent=t;e.className="msg"+(ok?" ok":"")}
+async function register(){
+const n=$("rn").value.trim(),e=$("re").value.trim().toLowerCase(),w=$("rw").value.trim(),p=$("rp").value;
+if(n.length<3)return msg("rm","Informe seu nome completo.");
+if(!/^\S+@\S+\.\S+$/.test(e))return msg("rm","E-mail inválido.");
+if(p.length<6)return msg("rm","A senha precisa de ao menos 6 caracteres.");
+if(p!==$("rc").value)return msg("rm","As senhas não conferem.");
+if(!$("rt").checked)return msg("rm","Aceite os termos para continuar.");
+const u=st("users")||{};if(u[e])return msg("rm","Este e-mail já está cadastrado.");
+u[e]={name:n,phone:w,pass:await hs(p)};st("users",u);st("session",{email:e,name:n});
+msg("rm","Conta criada com sucesso!",1);setTimeout(show,600)}
+async function login(){const e=$("le").value.trim().toLowerCase(),u=(st("users")||{})[e];
+if(!u||u.pass!==await hs($("lp").value))return msg("lm","E-mail ou senha incorretos.");
+st("session",{email:e,name:u.name});show()}
+function nav(){const s=st("session");$("no").classList.toggle("hide",!!s);$("yes").classList.toggle("hide",!s);if(s)$("nn").textContent="👤 "+s.name.split(" ")[0]}
+function show(){const s=st("session");if(!s)return tab("login");$("fm").classList.add("hide");$("me").classList.remove("hide");
+$("mn").textContent="Olá, "+s.name.split(" ")[0]+"!";$("mem").textContent=s.email;$("av").textContent=s.name[0].toUpperCase();nav()}
+function logout(){try{localStorage.removeItem("session")}catch(e){}nav();tab("login");closeAuth()}
+nav();
+const end=Date.now()+3*864e5+5*36e5;
+setInterval(()=>{const t=Math.max(0,end-Date.now()),f=(i,v)=>$(i).textContent=String(v).padStart(2,"0");
+f("d",Math.floor(t/864e5));f("h",Math.floor(t%864e5/36e5));f("m",Math.floor(t%36e5/6e4));f("s",Math.floor(t%6e4/1e3))},1000);
+const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+
+const PLANS={essencial:{n:"Essencial",v:65},completo:{n:"Completo",v:147}};
+let pending=null;
+function tl(i,v){return i+String(v.length).padStart(2,"0")+v}
+function crc(t){let c=0xFFFF;for(let i=0;i<t.length;i++){c^=t.charCodeAt(i)<<8;for(let j=0;j<8;j++)c=c&0x8000?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF}return c.toString(16).toUpperCase().padStart(4,"0")}
+function pix(v){const cl=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
+const p=tl("00","01")+tl("01","11")+tl("26",tl("00","br.gov.bcb.pix")+tl("01",CONFIG.PIX_KEY))+tl("52","0000")+tl("53","986")+tl("54",v.toFixed(2))+tl("58","BR")+tl("59",cl(CONFIG.NOME).slice(0,25))+tl("60",cl(CONFIG.CIDADE).slice(0,15))+tl("62",tl("05","***"))+"6304";return p+crc(p)}
+function buy(k){if(st("session"))openCheckout(k);else{pending=k;openAuth("reg")}}
+const _show=show;show=function(){_show();if(pending){const k=pending;pending=null;closeAuth();openCheckout(k)}};
+function openCheckout(k){const p=PLANS[k],s=st("session");$("ck").classList.add("on");
+$("ckp").textContent="Plano "+p.n+" · R$ "+p.v.toFixed(2).replace(".",",");
+$("ckw").classList.toggle("hide",!/^CONFIGURE/.test(CONFIG.PIX_KEY));
+const code=pix(p.v);$("pixc").value=code;const q=$("qr");q.innerHTML="";
+try{new QRCode(q,{text:code,width:200,height:200,correctLevel:QRCode.CorrectLevel.M})}catch(e){q.textContent="QR Code indisponível"}
+const o=st("orders")||{};o[s.email]={plan:k,t:Date.now()};st("orders",o);
+$("wal").href="https://wa.me/"+CONFIG.WHATSAPP+"?text="+encodeURIComponent("Olá! Paguei o plano "+p.n+" (R$ "+p.v+") via Pix. Nome: "+s.name+" · E-mail: "+s.email+". Segue o comprovante:")}
+function copyPix(){const i=$("pixc"),ok=()=>{$("cpb").textContent="Copiado ✓";setTimeout(()=>$("cpb").textContent="Copiar",2000)};
+if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,()=>{i.select();document.execCommand("copy");ok()});else{i.select();document.execCommand("copy");ok()}}
+function closeCk(){$("ck").classList.remove("on")}
+function closeAr(){$("ar").classList.remove("on")}
+function openArea(){if(!st("session"))return openAuth("login");$("ar").classList.add("on");renderArea()}
+function renderArea(){const s=st("session");
+if(!(st("access")||{})[s.email]){$("arc").innerHTML='<div style="max-width:420px;margin:0 auto;text-align:center"><div style="font-size:3rem">🔒</div><h3>Área do aluno</h3><p class="d">Digite o código de acesso que você recebeu após a confirmação do Pix.</p><input type="text" id="code" placeholder="Seu código" style="text-align:center"><div class="msg" id="cm"></div><button class="btn" onclick="checkCode()">Liberar aulas</button><button class="btn o" style="margin-top:10px" onclick="closeAr();buy(\'essencial\')">Ainda não comprei</button></div>';return}
+let h="",m="";CONFIG.AULAS.forEach((a,i)=>{if(a.m!==m){m=a.m;h+='<div class="lm">'+m+'</div>'}h+='<button class="li" id="li'+i+'" onclick="pick('+i+')">▶ '+a.t+'</button>'});
+$("arc").innerHTML='<h3>🎬 Suas videoaulas</h3><p class="d">Olá, '+s.name.split(" ")[0]+'! Bons estudos.</p><div class="pl"><div class="vid" id="vid"></div><div class="lst">'+h+'</div></div>';pick(0)}
+function pick(i){const a=CONFIG.AULAS[i];document.querySelectorAll(".li").forEach(b=>b.classList.remove("on"));$("li"+i).classList.add("on");
+$("vid").innerHTML=a.id?'<iframe src="https://www.youtube-nocookie.com/embed/'+a.id+'" title="'+a.t+'" allow="accelerometer;encrypted-media;picture-in-picture" allowfullscreen></iframe>':'<div>🎬 <b>'+a.t+'</b><br>Vídeo em breve.</div>'}
+function checkCode(){const v=$("code").value.trim().toUpperCase(),s=st("session");
+if(CONFIG.CODIGOS.some(c=>c.toUpperCase()===v)){const a=st("access")||{};a[s.email]=true;st("access",a);renderArea()}else msg("cm","Código inválido. Confira o código enviado pelo WhatsApp.")}
+</script>
+</body>
+</html>
